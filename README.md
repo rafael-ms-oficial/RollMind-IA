@@ -35,8 +35,21 @@ Essa organização mantém a Startup Bible consistente à medida que a empresa c
 14-Legal/           — Termos, Privacidade, IA Responsável, Compliance, Propriedade Intelectual
 15-Investors/        — Pitch Deck, Financial Model, KPIs, Cap Table, Fundraising
 16-Roadmap/         — Linha do tempo 2027–2035, marcos e plano de releases
+17-Governance/      — ADRs (decisões arquiteturais) e Templates (Vision, Roadmap, PRD, ADR)
 ```
 
-## Onde estamos
+## Governança da Documentação
 
-Camada estratégica (00-Executive, 01-Company, 02-Strategy) concluída. Próxima fase: Product Vision e Product Roadmap em `04-Product`, seguidos do Business Plan em `03-Business`.
+A estrutura de pastas (`00` a `16`) representa os domínios permanentes da empresa e não é reordenada em função da prioridade do momento. A ordem de execução é controlada apenas pela seção "Current Phase" abaixo. Ver [ADR-0001](17-Governance/ADRs/ADR-0001%20-%20Repository%20Structure%20vs%20Execution%20Order.md).
+
+Todo novo documento de Vision, Roadmap, PRD ou ADR deve partir dos templates em [17-Governance/Templates](17-Governance/Templates/).
+
+## Current Phase
+
+* ✅ Executive (`00-Executive`)
+* ✅ Company (`01-Company`)
+* ✅ Strategy (`02-Strategy`)
+* 🟢 Product Vision (`04-Product`) — em andamento
+* ⬜ Product Roadmap (`04-Product`)
+* ⬜ PRD (`04-Product/PRD`)
+* ⬜ Business Plan (`03-Business`)
